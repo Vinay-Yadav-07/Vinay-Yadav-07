@@ -1,5 +1,11 @@
-# 💫 About Me:
-👋 Hi there, I'm Vinay Yadav<br><br>🎓 Third Year B.Tech IT Engineering Student<br>📍 Vidyalankar Institute of Technology, Mumbai<br>💻 Full Stack Web Developer | ML Enthusiast<br>🚀 Passionate about Machine Learning & Scalable Web Applications
+#👋 Hi there, I'm Vinay Yadav<br><br>
+🎓 Third Year B.Tech IT Engineering Student<br>📍 Vidyalankar Institute of Technology, Mumbai<br>💻 Full Stack Web Developer | ML Enthusiast<br>🚀 Passionate about Machine Learning & Scalable Web Applications
+
+## 💫 About Me:
+I’m a B.Tech Information Technology student with a strong academic background and hands-on experience in full-stack development and machine learning.<br>
+I enjoy building real-world, scalable applications, working across both frontend and backend, and applying data-driven approaches to solve practical problems.<br><r>
+
+Currently, I’m expanding my expertise in Machine Learning, Cloud Fundamentals, and clean software architecture, while continuously building projects and improving code quality.
 
 
 ## 🌐 Socials:
